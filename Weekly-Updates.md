@@ -54,6 +54,6 @@ Automatically maintained log of weekly activity across `NOAA-EMC/global-workflow
 | Branches worked on | 4 |
 | Repositories | global-workflow |
 
-**Main focus:** EE2 environment variable renaming effort — systematically replacing `gfs`-prefixed variables (e.g. `HOMEgfs`, `VARgfs`) with global equivalents (`HOMEglobal`, `VARglobal`) across scripts, submodules, and YAML configs.
+This week's work centered on the **EE2 environment variable renaming effort**, progressing systematically through the codebase to replace NET-specific `gfs`-prefixed variables (e.g. `HOMEgfs`, `VARgfs`) with their global equivalents (`HOMEglobal`, `VARglobal`). Changes spanned scripts, YAML configs, submodules (gdas, ufs_utils), and conversion utilities across branches `maint/EE2_rename` and `maint/gfs17_EE2_global`. In parallel, the `maint/path` branch continued tracking upstream `develop`, and a new `feature/daily-wiki-automation` branch was set up to automate weekday wiki activity summaries via GitHub Actions.
 
 ---
